@@ -1,37 +1,55 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Страница не найдена — 404 | Kenney Sales</title>
-<meta name="description" content="Ошибка 404 — запрашиваемая страница магазина техники Kenney Sales не найдена. Вернитесь на главную, в каталог товаров или к нашим проектам.">
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Segoe UI',Arial,sans-serif;background:#f4f6f9;color:#1a2b4a;display:flex;justify-content:center;align-items:center;min-height:100vh}
-.box{background:#fff;border-radius:16px;box-shadow:0 8px 30px rgba(0,0,0,.1);padding:50px 40px;max-width:600px;text-align:center}
-.logo{font-size:24px;font-weight:700;margin-bottom:20px}
-.logo span{color:#ff6b00}
-.code{font-size:96px;font-weight:800;color:#ff6b00;line-height:1}
-h1{font-size:22px;margin:15px 0 10px}
-p{color:#5a6b85;font-size:15px;line-height:1.6;margin-bottom:25px}
-.links{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
-.links a{padding:10px 18px;background:#eef2f7;color:#1a2b4a;text-decoration:none;border-radius:8px;font-size:14px;transition:.2s}
-.links a:hover{background:#ff6b00;color:#fff}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Страница не найдена — Ошибка 404 | Служба доставки</title>
+    <meta name="description" content="К сожалению, запрашиваемая страница не найдена. Вернитесь на главную службу доставки, рассчитайте стоимость посылки, отследите посылку по трек-номеру или найдите ближайшее отделение в вашем городе. Мы поможем отправить груз!">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="box">
-<div class="logo">Kenney<span> магазин техники</span></div>
-<div class="code">404</div>
-<h1>Такой страницы нет в нашем каталоге</h1>
-<p>Ссылка могла устареть или вы ошиблись в адресе. Перейдите в нужный раздел:</p>
-<div class="links">
-<a href="/ssss/">Главная</a>
-<a href="/ssss/products/">Товары</a>
-<a href="/ssss/проекты/">Проекты</a>
-<a href="/ssss/команда/">Команда</a>
-<a href="/ssss/vk/"> Мы в ВК</a>
-</div>
-</div>
+    <header>
+        <div class="logo">Служба доставки</div>
+        <nav>
+            <a href="order.html">Сделать заказ</a>
+            <a href="track.html">Отследить посылку</a>
+            <a href="payment.html">Online оплата</a>
+            <a href="review.html">Написать отзыв</a>
+            <a href="about.html">О сайте</a>
+        </nav>
+    </header>
+
+    <main class="error-page">
+        <div class="error-content">
+            <h1>404</h1>
+            <h2>Такая посылка не найдена </h2>
+            <p>Возможно, страница была перемещена или удалена. Но не переживайте — мы поможем вам отправить или отследить посылку.</p>
+
+            <div class="error-suggestions">
+                <h3>Что можно сделать:</h3>
+                <ul>
+                    <li><a href="index.html">Вернуться на главную</a></li>
+                    <li> <a href="order.html">Сделать заказ и зарегистрировать посылку</a></li>
+                    <li><a href="track.html">Отследить посылку по трек-номеру</a></li>
+                    <li> <a href="calculate.html">Рассчитать стоимость доставки</a></li>
+                    <li> <a href="branches.html">Найти отделение в вашем городе</a></li>
+                    <li> <a href="contacts.html">Связаться с поддержкой</a></li>
+                </ul>
+            </div>
+
+            <div class="search-box">
+                <h3>Или воспользуйтесь поиском:</h3>
+                <form action="/search" method="get">
+                    <input type="text" name="q" placeholder="Найти услугу, отделение или трек-номер...">
+                    <button type="submit">Найти</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 Служба доставки — доставка посылок и грузов по России</p>
+        <p>Телефон: 8-800-555-35-35 | info@delivery.ru</p>
+    </footer>
 </body>
 </html>
