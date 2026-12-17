@@ -1,0 +1,3 @@
+A=User-agent:*
+Disallow: /image/
+Disallow: /admin/
