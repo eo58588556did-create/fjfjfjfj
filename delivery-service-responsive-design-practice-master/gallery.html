@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Галерея — ДоставкаПро | Служба доставки посылок и грузов</title>
+    <meta name="description" content="Фотогалерея службы доставки ДоставкаПро: курьеры, сортировочные центры, упаковка посылок, отделения в городах России.">
+
+    <!-- OpenGraph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Галерея — ДоставкаПро">
+    <meta property="og:description" content="Фотогалерея службы доставки посылок и грузов по России.">
+    <meta property="og:url" content="https://dostavkapro.ru/gallery.html">
+    <meta property="og:image" content="https://dostavkapro.ru/assets/images/gallery/og-gallery.jpg">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:site_name" content="ДоставкаПро">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+    <!-- Lightbox2 CSS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css" rel="stylesheet">
+
+    <!-- Schema.org: ItemList + ImageObject для галереи -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "Галерея службы доставки ДоставкаПро",
+      "numberOfItems": 15,
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "item": { "@type": "ImageObject", "name": "Курьер с посылкой", "contentUrl": "https://dostavkapro.ru/assets/images/gallery/kurier-s-posylkoy.jpg" } },
+        { "@type": "ListItem", "position": 2, "item": { "@type": "ImageObject", "name": "Сортировочный центр", "contentUrl": "https://dostavkapro.ru/assets/images/gallery/sortirovochny-centr.jpg" } },
+        { "@type": "ListItem", "position": 3, "item": { "@type": "ImageObject", "name": "Фургон доставки", "contentUrl": "https://dostavkapro.ru/assets/images/gallery/furgon-dostavki.jpg" } },
+        { "@type": "ListItem", "position": 4, "item": { "@type": "ImageObject", "name": "Упаковка посылки", "contentUrl": "https://dostavkapro.ru/assets/images/gallery/upakovka-posylki.jpg" } },
+        { "@type": "ListItem", "position": 5, "item": { "@type": "ImageObject", "name": "Терминал самовывоза", "contentUrl": "https://dostavkapro.ru/assets/images/gallery/terminal-samovyvoza.jpg" } },
+        { "@type": "ListItem", "position": 6, "item": { "@type": "ImageObject", "name": "Сканер штрихкода", "contentUrl": "https://dostavkapro.ru/assets/images/gallery/skaner-shtrihkoda.jpg" } },
+        { "@type": "ListItem", "position": 7, "item": { "@type": "ImageObject", "name": "Велокурьер", "contentUrl": "https://dostavkapro.ru/assets/images/gallery/velokurier.jpg" } },
+        { "@type": "ListItem", "position": 8, "item": { "@type": "ImageObject", "name": "Мобильное приложение", "contentUrl": "https://dostavkapro.ru/assets/images/gallery/mobilnoe-prilozhenie.jpg" } },
+        { "@type": "ListItem", "position": 9, "item": { "@type": "ImageObject", "name": "Склад посылок", "contentUrl": "https://dostavkapro.ru/assets/images/gallery/sklad-posylok.jpg" } },
+        { "@type": "ListItem", "position": 10, "item": { "@type": "ImageObject", "name": "Документы доставки", "contentUrl": "https://dostavkapro.ru/assets/images/gallery/dokumenty-dostavki.jpg" } },
+        { "@type": "ListItem", "position": 11, "item": { "@type": "ImageObject", "name": "Курьер у двери", "contentUrl": "https://dostavkapro.ru/assets/images/gallery/kurier-u-dveri.jpg" } },
+        { "@type": "ListItem", "position": 12, "item": { "@type": "ImageObject", "name": "Грузовик доставки", "contentUrl": "https://dostavkapro.ru/assets/images/gallery/gruzovik-dostavki.jpg" } },
+        { "@type": "ListItem", "position": 13, "item": { "@type": "ImageObject", "name": "Оператор колл-центра", "contentUrl": "https://dostavkapro.ru/assets/images/gallery/operator-kolcentra.jpg" } },
+        { "@type": "ListItem", "position": 14, "item": { "@type": "ImageObject", "name": "Карта маршрута", "contentUrl": "https://dostavkapro.ru/assets/images/gallery/karta-marshruta.jpg" } },
+        { "@type": "ListItem", "position": 15, "item": { "@type": "ImageObject", "name": "Команда компании", "contentUrl": "https://dostavkapro.ru/assets/images/gallery/komanda-kompanii.jpg" } }
+      ]
+    }
+    </script>
+
+    <style>
+        .gallery-figure {
+            transition: transform 0.2s ease-in-out;
+        }
+        .gallery-figure:hover {
+            transform: translateY(-4px);
+        }
+        .gallery-figure img {
+            cursor: pointer;
+            object-fit: cover;
+            height: 220px;
+            width: 100%;
+        }
+        .gallery-figure figcaption {
+            font-size: 0.9rem;
+            color: #6c757d;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Навигация (как в index.html) -->
+<nav class="navbar navbar-expand-lg bg-light shadow-sm m-sm-1 sticky-top">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="index.html">ДоставкаПро</a>
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#nav-collapsable-content"
+                aria-controls="nav-collapsable-content"
+                aria-expanded="false"
+                aria-label="Открыть навигацию">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div id="nav-collapsable-content" class="collapse navbar-collapse justify-content-end">
+            <ul class="navbar-nav nav-underline">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Главная</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="order-create.html">Сделать заказ</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="track.html">Отследить посылку</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="online-payment.html">Online оплата</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="comment-create.html">Написать отзыв</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="gallery.html">Галерея</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">О сайте</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Заголовок страницы -->
+<div class="container mt-4 mb-3">
+    <h1>Галерея службы доставки «ДоставкаПро»</h1>
+    <p class="lead">Фотографии нашей работы: от приёма посылки до вручения адресату. Нажмите на изображение, чтобы увеличить.</p>
+</div>
+
+<!-- Галерея: 15 изображений -->
+<div class="container mb-5">
+    <div class="row g-4">
+
+        <!-- 1. Курьер с посылкой -->
+        <div class="col-12 col-sm-6 col-lg-4">
+            <figure class="gallery-figure text-center" itemscope itemtype="https://schema.org/ImageObject">
+                <a href="assets/images/gallery/1.jpg"
+                   class="example-image-link"
+                   data-lightbox="gallery"
+                   data-title="Курьер в фирменной форме вручает посылку клиенту на дому">
+                    <img src="assets/images/gallery/1.jpg"
+                         alt="Курьер доставляет посылку клиенту"
+                         title="Доставка на дом за 2 часа"
+                         itemprop="contentUrl"
+                         class="img-fluid rounded shadow-sm"
+                         loading="lazy"
+                         width="480" height="320">
+                </a>
+                <figcaption class="mt-2" itemprop="description">Курьер доставляет посылку клиенту</figcaption>
+                <meta itemprop="name" content="Курьер с посылкой">
+                <meta itemprop="author" content="ДоставкаПро">
+            </figure>
+        </div>
+
+        <!-- 2. Сортировочный центр -->
+        <div class="col-12 col-sm-6 col-lg-4">
+            <figure class="gallery-figure text-center" itemscope itemtype="https://schema.org/ImageObject">
+                <a href="assets/images/gallery/2.jpg"
+                   data-lightbox="gallery"
+                   data-title="Современный сортировочный центр с конвейерной лентой">
+                    <img src="assets/images/gallery/2.jpg"
+                         alt="Сортировочный центр доставки посылок"
+                         title="Автоматизированная сортировка грузов"
+                         itemprop="contentUrl"
+                         class="img-fluid rounded shadow-sm"
+                         loading="lazy"
+                         width="480" height="320">
+                </a>
+                <figcaption class="mt-2">Сортировочный центр «ДоставкаПро»</figcaption>
+            </figure>
+        </div>
+
+        <!-- 3. Фургон доставки -->
+        <div class="col-12 col-sm-6 col-lg-4">
+            <figure class="gallery-figure text-center" itemscope itemtype="https://schema.org/ImageObject">
+                <a href="assets/images/gallery/3.jpg"
+                   data-lightbox="gallery"
+                   data-title="Фирменный фургон с логотипом компании на парковке">
+                    <img src="assets/images/gallery/mini-furgon-dostavki.jpg"
+                         alt="Фургон курьерской службы доставки"
+                         title="Автопарк компании — 50 фургонов"
+                         itemprop="contentUrl"
+                         class="img-fluid rounded shadow-sm"
+                         loading="lazy"
+                         width="480" height="320">
+                </a>
+                <figcaption class="mt-2">Фирменный фургон доставки</figcaption>
+            </figure>
+        </div>
+
+        <!-- 4. Упаковка посылки -->
+        <div class="col-12 col-sm-6 col-lg-4">
+            <figure class="gallery-figure text-center" itemscope itemtype="https://schema.org/ImageObject">
+                <a href="assets/images/gallery/4.jpg"
+                   data-lightbox="gallery"
+                   data-title="Сотрудник упаковывает хрупкий товар в защитную коробку">
+                    <img src="assets/images/gallery/mini-upakovka-posylki.jpg"
+                         alt="Упаковка посылки в защитную коробку"
+                         title="Бережная упаковка хрупких грузов"
+                         itemprop="contentUrl"
+                         class="img-fluid rounded shadow-sm"
+                         loading="lazy"
+                         width="480" height="320">
+                </a>
+                <figcaption class="mt-2">Упаковка посылки</figcaption>
+            </figure>
+        </div>
+
+        <!-- 5. Терминал самовывоза -->
+        <div class="col-12 col-sm-6 col-lg-4">
+            <figure class="gallery-figure text-center" itemscope itemtype="https://schema.org/ImageObject">
+                <a href="assets/images/gallery/5.jpg"
+                   data-lightbox="gallery"
+                   data-title="Терминал самовывоза с постаматами в торговом центре">
+                    <img src="assets/images/gallery/mini-terminal-samovyvoza.jpg"
+                         alt="Терминал самовывоза посылок"
+                         title="Постаматы в 30 точках города"
+                         itemprop="contentUrl"
+                         class="img-fluid rounded shadow-sm"
+                         loading="lazy"
+                         width="480" height="320">
+                </a>
+                <figcaption class="mt-2">Терминал самовывоза</figcaption>
+            </figure>
+        </div>
+
+        <!-- 6. Сканер штрихкода -->
+        <div class="col-12 col-sm-6 col-lg-4">
+            <figure class="gallery-figure text-center" itemscope itemtype="https://schema.org/ImageObject">
+                <a href="assets/images/gallery/6.jpg"
+                   data-lightbox="gallery"
+                   data-title="Курьер сканирует штрихкод посылки перед выдачей">
+                    <img src="assets/images/gallery/mini-skaner-shtrihkoda.jpg"
+                         alt="Сканер штрихкода посылки"
+                         title="Электронный учёт каждой посылки"
+                         itemprop="contentUrl"
+                         class="img-fluid rounded shadow-sm"
+                         loading="lazy"
+                         width="480" height="320">
+                </a>
+                <figcaption class="mt-2">Сканирование штрихкода</figcaption>
+            </figure>
+        </div>
+
+        <!-- 7. Велокурьер -->
+        <div class="col-12 col-sm-6 col-lg-4">
+            <figure class="gallery-figure text-center" itemscope itemtype="https://schema.org/ImageObject">
+                <a href="assets/images/gallery/7.jpg"
+                   data-lightbox="gallery"
+                   data-title="Велокурьер везёт срочный документ через центр города">
+                    <img src="assets/images/gallery/mini-velokurier.jpg"
+                         alt="Велокурьер доставляет документы"
+                         title="Экологичная доставка на велосипеде"
+                         itemprop="contentUrl"
+                         class="img-fluid rounded shadow-sm"
+                         loading="lazy"
+                         width="480" height="320">
+                </a>
+                <figcaption class="mt-2">Велокурьер</figcaption>
+            </figure>
+        </div>
+
+        <!-- 8. Мобильное приложение -->
+        <div class="col-12 col-sm-6 col-lg-4">
+            <figure class="gallery-figure text-center" itemscope itemtype="https://schema.org/ImageObject">
+                <a href="assets/images/gallery/8.jpg"
+                   data-lightbox="gallery"
+                   data-title="Скриншот мобильного приложения с картой отслеживания">
+                    <img src="assets/images/gallery/mini-mobilnoe-prilozhenie.jpg"
+                         alt="Мобильное приложение для отслеживания"
+                         title="Трекинг посылок в реальном времени"
+                         itemprop="contentUrl"
+                         class="img-fluid rounded shadow-sm"
+                         loading="lazy"
+                         width="480" height="320">
+                </a>
+                <figcaption class="mt-2">Мобильное приложение</figcaption>
+            </figure>
+        </div>
+
+        <!-- 9. Склад посылок -->
+        <div class="col-12 col-sm-6 col-lg-4">
+            <figure class="gallery-figure text-center" itemscope itemtype="https://schema.org/ImageObject">
+                <a href="assets/images/gallery/9.jpg"
+                   data-lightbox="gallery"
+                   data-title="Склад временного хранения посылок со стеллажами">
+                    <img src="assets/images/gallery/mini-sklad-posylok.jpg"
+                         alt="Склад хранения посылок"
+                         title="Охраняемый склад 2000 м²"
+                         itemprop="contentUrl"
+                         class="img-fluid rounded shadow-sm"
+                         loading="lazy"
+                         width="480" height="320">
+                </a>
+                <figcaption class="mt-2">Склад посылок</figcaption>
+            </figure>
+        </div>
+
+        <!-- 10. Документы доставки -->
+        <div class="col-12 col-sm-6 col-lg-4">
+            <figure class="gallery-figure text-center" itemscope itemtype="https://schema.org/ImageObject">
+                <a href="assets/images/gallery/10.jpg"
+                   data-lightbox="gallery"
+                   data-title="Накладные и документы курьерской доставки">
+                    <img src="assets/images/gallery/mini-dokumenty-dostavki.jpg"
+                         alt="Документы курьерской доставки"
+                         title="Электронные и бумажные накладные"
+                         itemprop="contentUrl"
+                         class="img-fluid rounded shadow-sm"
+                         loading="lazy"
+                         width="480" height="320">
+                </a>
+                <figcaption class="mt-2">Документы доставки</figcaption>
+            </figure>
+        </div>
+
+        <!-- 11. Курьер у двери -->
+        <div class="col-12 col-sm-6 col-lg-4">
+            <figure class="gallery-figure text-center" itemscope itemtype="https://schema.org/ImageObject">
+                <a href="assets/images/gallery/11.jpg"
+                   data-lightbox="gallery"
+                   data-title="Курьер звонит в дверь квартиры клиента">
+                    <img src="assets/images/gallery/mini-kurier-u-dveri.jpg"
+                         alt="Курьер у двери клиента"
+                         title="Бесконтактная доставка по желанию"
+                         itemprop="contentUrl"
+                         class="img-fluid rounded shadow-sm"
+                         loading="lazy"
+                         width="480" height="320">
+                </a>
+                <figcaption class="mt-2">Курьер у двери</figcaption>
+            </figure>
+        </div>
+
+        <!-- 12. Грузовик доставки -->
+        <div class="col-12 col-sm-6 col-lg-4">
+            <figure class="gallery-figure text-center" itemscope itemtype="https://schema.org/ImageObject">
+                <a href="assets/images/gallery/12.jpg"
+                   data-lightbox="gallery"
+                   data-title="Грузовик для перевозки крупногабаритных посылок">
+                    <img src="assets/images/gallery/mini-gruzovik-dostavki.jpg"
+                         alt="Грузовик для крупных посылок"
+                         title="Доставка грузов до 5 тонн"
+                         itemprop="contentUrl"
+                         class="img-fluid rounded shadow-sm"
+                         loading="lazy"
+                         width="480" height="320">
+                </a>
+                <figcaption class="mt-2">Грузовик доставки</figcaption>
+            </figure>
+        </div>
+
+        <!-- 13. Оператор колл-центра -->
+        <div class="col-12 col-sm-6 col-lg-4">
+            <figure class="gallery-figure text-center" itemscope itemtype="https://schema.org/ImageObject">
+                <a href="assets/images/gallery/13.jpg"
+                   data-lightbox="gallery"
+                   data-title="Оператор колл-центра отвечает на звонок клиента">
+                    <img src="assets/images/gallery/mini-operator-kolcentra.jpg"
+                         alt="Оператор колл-центра"
+                         title="Поддержка 24/7 по телефону"
+                         itemprop="contentUrl"
+                         class="img-fluid rounded shadow-sm"
+                         loading="lazy"
+                         width="480" height="320">
+                </a>
+                <figcaption class="mt-2">Оператор колл-центра</figcaption>
+            </figure>
+        </div>
+
+        <!-- 14. Карта маршрута -->
+        <div class="col-12 col-sm-6 col-lg-4">
+            <figure class="gallery-figure text-center" itemscope itemtype="https://schema.org/ImageObject">
+                <a href="assets/images/gallery/14.jpg"
+                   data-lightbox="gallery"
+                   data-title="Экран с картой и построенным маршрутом курьера">
+                    <img src="assets/images/gallery/mini-karta-marshruta.jpg"
+                         alt="Карта маршрута курьера"
+                         title="Оптимизация маршрута через GPS"
+                         itemprop="contentUrl"
+                         class="img-fluid rounded shadow-sm"
+                         loading="lazy"
+                         width="480" height="320">
+                </a>
+                <figcaption class="mt-2">Карта маршрута</figcaption>
+            </figure>
+        </div>
+
+        <!-- 15. Команда компании -->
+        <div class="col-12 col-sm-6 col-lg-4">
+            <figure class="gallery-figure text-center" itemscope itemtype="https://schema.org/ImageObject">
+                <a href="assets/images/gallery/15.jpg"
+                   data-lightbox="gallery"
+                   data-title="Команда сотрудников компании на корпоративном фото">
+                    <img src="assets/images/gallery/mini-komanda-kompanii.jpg"
+                         alt="Команда сотрудников компании"
+                         title="Более 1000 сотрудников по всей России"
+                         itemprop="contentUrl"
+                         class="img-fluid rounded shadow-sm"
+                         loading="lazy"
+                         width="480" height="320">
+                </a>
+                <figcaption class="mt-2">Команда «ДоставкаПро»</figcaption>
+            </figure>
+        </div>
+
+    </div>
+</div>
+
+<!-- Футер (как в index.html) -->
+<footer class="p-3 text-bg-dark fs-6 fw-light d-flex justify-content-between">
+    <div>
+        <span class="text-white-50">&COPY;</span> Orlova Natalia, 2026,
+        <a href="https://github.com/Vortex-V"
+           target="_blank"
+           class="link-light link-underline link-underline-opacity-0 link-underline-opacity-50-hover">
+            My Git
+        </a>
+    </div>
+    <a href="sitemap.html" class="link-light link-underline link-underline-opacity-0 link-underline-opacity-50-hover">Карта сайта</a>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+
+<!-- Lightbox2 JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"></script>
+
+</body>
+</html>

@@ -1,3 +1,6 @@
-A=User-agent:*
-Disallow: /image/
-Disallow: /admin/
+User-agent: *
+Allow: /
+Allow: /assets/images/
+Allow: /gallery.html
+
+Sitemap: https://dostavkapro.ru/sitemap-images.xml
